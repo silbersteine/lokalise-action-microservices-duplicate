@@ -33,7 +33,6 @@ jobs:
           skip_include_tags: true
           additional_params: >
             {
-              "indentation": "2sp",
               "include_tags": ["${{ github.event.repository.name }}"]
             }
           post_process_command: |
